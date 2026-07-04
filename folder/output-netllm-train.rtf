@@ -1,0 +1,300 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2822
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 Menlo-Regular;\f1\fnil\fcharset0 Menlo-Bold;}
+{\colortbl;\red255\green255\blue255;\red0\green0\blue0;\red47\green180\blue29;\red64\green11\blue217;
+}
+{\*\expandedcolortbl;;\csgray\c0;\cssrgb\c20241\c73898\c14950;\cssrgb\c32309\c18666\c88229;
+}
+\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\partightenfactor0
+
+\f0\fs22 \cf2 \CocoaLigature0 (vp_netllm) 
+\f1\b \cf3 user@mlearn
+\f0\b0 \cf2 :
+\f1\b \cf4 ~/sarthak/new_folder/NetLLM-master/viewport_prediction
+\f0\b0 \cf2 $ python run_plm.py --adapt --train-dataset Jin2022 --his-window 10 --fut-window 20 --plm-type gpt2 --plm-size base --epochs 40 --bs 1 --lr 0.0002 --grad-accum-steps 32 --device cuda:0 --steps-per-valid 5000 --save-checkpoint-per-epoch 1 --rank 32 --scheduled-sampling\
+/home/user/miniconda3/envs/vp_netllm/lib/python3.8/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.\
+  torch.utils._pytree._register_pytree_node(\
+/home/user/miniconda3/envs/vp_netllm/lib/python3.8/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.\
+  torch.utils._pytree._register_pytree_node(\
+/home/user/miniconda3/envs/vp_netllm/lib/python3.8/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.\
+  torch.utils._pytree._register_pytree_node(\
+Namespace(adapt=True, bs=1, compile=False, dataset_frequency=5, device='cuda:0', device_mid=None, device_out='cuda:0', epochs=40, epochs_per_valid=None, freeze_plm=False, fut_window=20, grad_accum_steps=32, his_window=10, lr=0.0002, mix_rate=0.04, model_path=None, plm_size='base', plm_type='gpt2', rank=32, report_loss_per_steps=100, resume=False, resume_path=None, sample_step=15, save_checkpoint_per_epoch=1, save_checkpoint_per_step=None, scheduled_sampling=True, seed=1, steps_per_valid=5000, test=False, test_dataset='Jin2022', train_dataset='Jin2022', trim_head=30, trim_tail=60, using_multimodal=False, weight_decay=0.0001)\
+/home/user/miniconda3/envs/vp_netllm/lib/python3.8/site-packages/transformers/modeling_utils.py:484: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.\
+  return torch.load(checkpoint_file, map_location=map_location)\
+If tokenizer is loaded:  [31373, 995] \
+\
+/home/user/miniconda3/envs/vp_netllm/lib/python3.8/site-packages/torch/cuda/__init__.py:654: UserWarning: Can't initialize NVML\
+  warnings.warn("Can't initialize NVML")\
+/home/user/miniconda3/envs/vp_netllm/lib/python3.8/site-packages/peft/tuners/lora/model.py:311: UserWarning: fan_in_fan_out is set to False but the target module is `Conv1D`. Setting fan_in_fan_out to True.\
+  warnings.warn(\
+trainable params: 1179648 || all params: 125619456 || trainable%: 0.939064725769868\
+PLM model architecture:\
+PeftModelForFeatureExtraction(\
+  (base_model): LoraModel(\
+    (model): GPT2NetworkingHeadModel(\
+      (transformer): GPT2Model(\
+        (wte): Embedding(50257, 768)\
+        (wpe): Embedding(1024, 768)\
+        (drop): Dropout(p=0.1, inplace=False)\
+        (h): ModuleList(\
+          (0-11): 12 x GPT2Block(\
+            (ln_1): LayerNorm((768,), eps=1e-05, elementwise_affine=True)\
+            (attn): GPT2Attention(\
+              (c_attn): Linear(\
+                in_features=768, out_features=2304, bias=True\
+                (lora_dropout): ModuleDict(\
+                  (default): Dropout(p=0.05, inplace=False)\
+                )\
+                (lora_A): ModuleDict(\
+                  (default): Linear(in_features=768, out_features=32, bias=False)\
+                )\
+                (lora_B): ModuleDict(\
+                  (default): Linear(in_features=32, out_features=2304, bias=False)\
+                )\
+                (lora_embedding_A): ParameterDict()\
+                (lora_embedding_B): ParameterDict()\
+              )\
+              (c_proj): Conv1D()\
+              (attn_dropout): Dropout(p=0.1, inplace=False)\
+              (resid_dropout): Dropout(p=0.1, inplace=False)\
+            )\
+            (ln_2): LayerNorm((768,), eps=1e-05, elementwise_affine=True)\
+            (mlp): GPT2MLP(\
+              (c_fc): Conv1D()\
+              (c_proj): Conv1D()\
+              (act): NewGELUActivation()\
+              (dropout): Dropout(p=0.1, inplace=False)\
+            )\
+          )\
+        )\
+        (ln_f): LayerNorm((768,), eps=1e-05, elementwise_affine=True)\
+      )\
+      (lm_head): Linear(in_features=768, out_features=50257, bias=False)\
+      (networking_head): NetworkingHead(\
+        (networking_head): Sequential(\
+          (0): Linear(in_features=768, out_features=3, bias=True)\
+          (1): Tanh()\
+        )\
+      )\
+    )\
+  )\
+)\
+Training on Jin2022 - bs: 1 - lr: 0.0002 - seed: 1\
+`use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`...\
+/home/user/miniconda3/envs/vp_netllm/lib/python3.8/site-packages/torch/_dynamo/eval_frame.py:600: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. In version 2.4 we will raise an exception if use_reentrant is not passed. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.\
+  return fn(*args, **kwargs)\
+/home/user/miniconda3/envs/vp_netllm/lib/python3.8/site-packages/torch/utils/checkpoint.py:295: FutureWarning: `torch.cpu.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cpu', args...)` instead.\
+  with torch.enable_grad(), device_autocast_ctx, torch.cpu.amp.autocast(**ctx.cpu_autocast_kwargs):  # type: ignore[attr-defined]\
+Epoch 0, global_step 100, average loss: 0.6909873314201832\
+Epoch 0, global_step 200, average loss: 0.2718566868454218\
+Epoch 0, global_step 300, average loss: 0.23161344725638627\
+Epoch 0, global_step 400, average loss: 0.19986994229257107\
+Epoch 0, global_step 500, average loss: 0.19349966298788787\
+Epoch 0, global_step 600, average loss: 0.1737504527717829\
+Epoch 0, global_step 700, average loss: 0.1506576581671834\
+Epoch 0, global_step 800, average loss: 0.13885205421596766\
+Epoch 0, global_step 900, average loss: 0.11740643385797739\
+Epoch 0, global_step 1000, average loss: 0.11833171421661973\
+Epoch 0, global_step 1100, average loss: 0.09850390335544944\
+Epoch 0, global_step 1200, average loss: 0.08770537381991744\
+Epoch 0, global_step 1300, average loss: 0.07120135575532913\
+Epoch 0, global_step 1400, average loss: 0.06804382271133363\
+Epoch 0, global_step 1500, average loss: 0.05913302236236632\
+Epoch 0, global_step 1600, average loss: 0.05192809549625963\
+Epoch 0, global_step 1700, average loss: 0.054189640963450074\
+Epoch 0, global_step 1800, average loss: 0.04387321844696999\
+Epoch 0, global_step 1900, average loss: 0.0393890239764005\
+Epoch 0, global_step 2000, average loss: 0.03712369129993021\
+Epoch 0, global_step 2100, average loss: 0.037561817904934285\
+Epoch 0, global_step 2200, average loss: 0.03073629116639495\
+Epoch 0, global_step 2300, average loss: 0.022939830906689166\
+Epoch 0, global_step 2400, average loss: 0.03189086099620909\
+Epoch 0, global_step 2500, average loss: 0.02591091218870133\
+Epoch 0, global_step 2600, average loss: 0.027859689332544804\
+Epoch 0, global_step 2700, average loss: 0.021498676016926767\
+Epoch 0, global_step 2800, average loss: 0.024007624676451088\
+Epoch 0, global_step 2900, average loss: 0.0373533452115953\
+Epoch 0, global_step 3000, average loss: 0.022873793672770263\
+Epoch 0, global_step 3100, average loss: 0.02686558256857097\
+Epoch 0, global_step 3200, average loss: 0.022926754532381893\
+Epoch 0, global_step 3300, average loss: 0.024382134238258003\
+Epoch 0, global_step 3400, average loss: 0.022611925692763178\
+Epoch 0, global_step 3500, average loss: 0.019433299929369242\
+Epoch 0, global_step 3600, average loss: 0.016543203354813157\
+Epoch 0, global_step 3700, average loss: 0.018448747324291616\
+Epoch 0, global_step 3800, average loss: 0.018855902610812336\
+Epoch 0, global_step 3900, average loss: 0.014469826314598321\
+Epoch 0, global_step 4000, average loss: 0.017359036246780306\
+Epoch 0, global_step 4100, average loss: 0.015171587278600782\
+Epoch 0, global_step 4200, average loss: 0.015505001614801586\
+Epoch 0, global_step 4300, average loss: 0.025180983555037527\
+Epoch 0, global_step 4400, average loss: 0.0173309972230345\
+Epoch 0, global_step 4500, average loss: 0.019451613563578576\
+Epoch 0, global_step 4600, average loss: 0.01581629712600261\
+Epoch 0, global_step 4700, average loss: 0.014952373690903187\
+Epoch 0, global_step 4800, average loss: 0.02113358983537182\
+Epoch 0, global_step 4900, average loss: 0.02389036359731108\
+Epoch 0, global_step 5000, average loss: 0.014365241194609553\
+Checkpoint saved at data/ft_plms/gpt2_base_low_rank/freeze_plm_False/Jin2022/5Hz/his_10_fut_20_ss_15_epochs_40_bs_32_lr_0.0002_seed_1_rank_32_scheduled_sampling_True/checkpoint\
+Best model (step 5000, average valid loss 0.04704980942665704) saved at data/ft_plms/gpt2_base_low_rank/freeze_plm_False/Jin2022/5Hz/his_10_fut_20_ss_15_epochs_40_bs_32_lr_0.0002_seed_1_rank_32_scheduled_sampling_True/best_model\
+Valid loss 0.04704980942665704  -  Best loss 0.04704980942665704 at step 5000\
+Epoch 0, global_step 5100, average loss: 0.018665951660368593\
+Epoch 0, global_step 5200, average loss: 0.015654214276000857\
+Epoch 0, global_step 5300, average loss: 0.011908352435566484\
+Epoch 0, global_step 5400, average loss: 0.014822772345505655\
+Epoch 0, global_step 5500, average loss: 0.013341201613657176\
+Epoch 0, global_step 5600, average loss: 0.020207166352774947\
+Epoch 0, global_step 5700, average loss: 0.01759193459060043\
+Epoch 0, global_step 5800, average loss: 0.013276389825623482\
+Epoch 0, global_step 5900, average loss: 0.011895642878953368\
+Epoch 0, global_step 6000, average loss: 0.013791385986842215\
+Epoch 0, global_step 6100, average loss: 0.012421259600669145\
+Epoch 0, global_step 6200, average loss: 0.017775729862041772\
+Epoch 0, global_step 6300, average loss: 0.018766438860911876\
+Epoch 0, global_step 6400, average loss: 0.01682172081898898\
+Epoch 0, global_step 6500, average loss: 0.014565778970718384\
+Epoch 0, global_step 6600, average loss: 0.012911474448628724\
+Epoch 0, global_step 6700, average loss: 0.015743223528843373\
+Epoch 0, global_step 6800, average loss: 0.011349052044097334\
+Epoch 0, global_step 6900, average loss: 0.01442064966307953\
+Epoch 0, global_step 7000, average loss: 0.012429687685798853\
+Epoch 0, global_step 7100, average loss: 0.01786028457339853\
+Epoch 0, global_step 7200, average loss: 0.012992056598886848\
+Epoch 0, global_step 7300, average loss: 0.01829639058094472\
+Epoch 0, global_step 7400, average loss: 0.009727218912448734\
+Epoch 0, global_step 7500, average loss: 0.013835457237437367\
+Epoch 0, global_step 7600, average loss: 0.013236964680254459\
+Epoch 0, global_step 7700, average loss: 0.016473250434501097\
+Epoch 0, global_step 7800, average loss: 0.018557168263942003\
+Epoch 0, global_step 7900, average loss: 0.016758404176216574\
+Epoch 0, global_step 8000, average loss: 0.01604148938320577\
+Epoch 0, global_step 8100, average loss: 0.011074910764582455\
+Epoch 0, global_step 8200, average loss: 0.013125553585123271\
+Epoch 0, global_step 8300, average loss: 0.010237691602669656\
+Epoch 0, global_step 8400, average loss: 0.009290779980365187\
+Epoch 0, global_step 8500, average loss: 0.013905148562043905\
+Epoch 0, global_step 8600, average loss: 0.014585811912547797\
+Epoch 0, global_step 8700, average loss: 0.014252519661094993\
+Epoch 0, global_step 8800, average loss: 0.014507458630250767\
+Epoch 1, global_step 8900, average loss: 0.013069755207980052\
+Epoch 1, global_step 9000, average loss: 0.012588945257011801\
+Epoch 1, global_step 9100, average loss: 0.01683905189158395\
+Epoch 1, global_step 9200, average loss: 0.009287258672993631\
+Epoch 1, global_step 9300, average loss: 0.013870422908803448\
+Epoch 1, global_step 9400, average loss: 0.013973733210004866\
+Epoch 1, global_step 9500, average loss: 0.011151909849140794\
+Epoch 1, global_step 9600, average loss: 0.013399908253923058\
+Epoch 1, global_step 9700, average loss: 0.013479062740225345\
+Epoch 1, global_step 9800, average loss: 0.006593029692303389\
+Epoch 1, global_step 9900, average loss: 0.013984258557902649\
+Epoch 1, global_step 10000, average loss: 0.013306414687540381\
+Checkpoint saved at data/ft_plms/gpt2_base_low_rank/freeze_plm_False/Jin2022/5Hz/his_10_fut_20_ss_15_epochs_40_bs_32_lr_0.0002_seed_1_rank_32_scheduled_sampling_True/checkpoint\
+Best model (step 10000, average valid loss 0.04338539831104429) saved at data/ft_plms/gpt2_base_low_rank/freeze_plm_False/Jin2022/5Hz/his_10_fut_20_ss_15_epochs_40_bs_32_lr_0.0002_seed_1_rank_32_scheduled_sampling_True/best_model\
+Valid loss 0.04338539831104429  -  Best loss 0.04338539831104429 at step 10000\
+Epoch 1, global_step 10100, average loss: 0.014562961419578642\
+Epoch 1, global_step 10200, average loss: 0.013138301125727593\
+Epoch 1, global_step 10300, average loss: 0.009397562827216462\
+Epoch 1, global_step 10400, average loss: 0.014107418211642653\
+Epoch 1, global_step 10500, average loss: 0.01340329019818455\
+Epoch 1, global_step 10600, average loss: 0.017137381141074003\
+Epoch 1, global_step 10700, average loss: 0.007417455750983209\
+Epoch 1, global_step 10800, average loss: 0.01960913124727085\
+Epoch 1, global_step 10900, average loss: 0.012798426519148053\
+Epoch 1, global_step 11000, average loss: 0.014062530889641494\
+Epoch 1, global_step 11100, average loss: 0.006918810436036438\
+Epoch 1, global_step 11200, average loss: 0.01751817426877096\
+Epoch 1, global_step 11300, average loss: 0.011331125569995493\
+Epoch 1, global_step 11400, average loss: 0.015221836945274845\
+Epoch 1, global_step 11500, average loss: 0.010809579724445939\
+Epoch 1, global_step 11600, average loss: 0.009404009524732828\
+Epoch 1, global_step 11700, average loss: 0.011207422947045416\
+Epoch 1, global_step 11800, average loss: 0.01264575009699911\
+Epoch 1, global_step 11900, average loss: 0.011487821243936196\
+Epoch 1, global_step 12000, average loss: 0.013337517108302563\
+Epoch 1, global_step 12100, average loss: 0.011905934235546738\
+Epoch 1, global_step 12200, average loss: 0.014033330868696793\
+Epoch 1, global_step 12300, average loss: 0.011024588061263784\
+Epoch 1, global_step 12400, average loss: 0.0152854301140178\
+Epoch 1, global_step 12500, average loss: 0.010876115513965487\
+Epoch 1, global_step 12600, average loss: 0.00801084415288642\
+Epoch 1, global_step 12700, average loss: 0.012285921134753153\
+Epoch 1, global_step 12800, average loss: 0.01187518959166482\
+Epoch 1, global_step 12900, average loss: 0.015518220799276606\
+Epoch 1, global_step 13000, average loss: 0.01024346389924176\
+Epoch 1, global_step 13100, average loss: 0.012081695152446628\
+Epoch 1, global_step 13200, average loss: 0.008029971584910527\
+Epoch 1, global_step 13300, average loss: 0.009638985089259222\
+Epoch 1, global_step 13400, average loss: 0.012377267815172672\
+Epoch 1, global_step 13500, average loss: 0.017817250550724566\
+Epoch 1, global_step 13600, average loss: 0.012387727537425236\
+Epoch 1, global_step 13700, average loss: 0.016117512775817886\
+Epoch 1, global_step 13800, average loss: 0.015246819369494916\
+Epoch 1, global_step 13900, average loss: 0.013259843713603914\
+Epoch 1, global_step 14000, average loss: 0.012972324972506612\
+Epoch 1, global_step 14100, average loss: 0.009736156139988452\
+Epoch 1, global_step 14200, average loss: 0.012550689559429885\
+Epoch 1, global_step 14300, average loss: 0.01108547460171394\
+Epoch 1, global_step 14400, average loss: 0.013285934115992859\
+Epoch 1, global_step 14500, average loss: 0.012894481463590637\
+Epoch 1, global_step 14600, average loss: 0.018067712150514125\
+Epoch 1, global_step 14700, average loss: 0.01647914543515071\
+Epoch 1, global_step 14800, average loss: 0.013014346829149872\
+Epoch 1, global_step 14900, average loss: 0.01370573992608115\
+Epoch 1, global_step 15000, average loss: 0.011311017869738862\
+Checkpoint saved at data/ft_plms/gpt2_base_low_rank/freeze_plm_False/Jin2022/5Hz/his_10_fut_20_ss_15_epochs_40_bs_32_lr_0.0002_seed_1_rank_32_scheduled_sampling_True/checkpoint\
+Best model (step 15000, average valid loss 0.04301760711467342) saved at data/ft_plms/gpt2_base_low_rank/freeze_plm_False/Jin2022/5Hz/his_10_fut_20_ss_15_epochs_40_bs_32_lr_0.0002_seed_1_rank_32_scheduled_sampling_True/best_model\
+Valid loss 0.04301760711467342  -  Best loss 0.04301760711467342 at step 15000\
+Epoch 1, global_step 15100, average loss: 0.013496048880042508\
+Epoch 1, global_step 15200, average loss: 0.009037141117732971\
+Epoch 1, global_step 15300, average loss: 0.009094316239934414\
+Epoch 1, global_step 15400, average loss: 0.015298288887133821\
+Epoch 1, global_step 15500, average loss: 0.011413670257898047\
+Epoch 1, global_step 15600, average loss: 0.01034115838818252\
+Epoch 1, global_step 15700, average loss: 0.013123550901655108\
+Epoch 1, global_step 15800, average loss: 0.008601658151019365\
+Epoch 1, global_step 15900, average loss: 0.014275276829721406\
+Epoch 1, global_step 16000, average loss: 0.012412512334994972\
+Epoch 1, global_step 16100, average loss: 0.010070963789476082\
+Epoch 1, global_step 16200, average loss: 0.015484236077172682\
+Epoch 1, global_step 16300, average loss: 0.0147666596644558\
+Epoch 1, global_step 16400, average loss: 0.009750415637390687\
+Epoch 1, global_step 16500, average loss: 0.005890512755140662\
+Epoch 1, global_step 16600, average loss: 0.01007777627906762\
+Epoch 1, global_step 16700, average loss: 0.015926422574557363\
+Epoch 1, global_step 16800, average loss: 0.011531774047762155\
+Epoch 1, global_step 16900, average loss: 0.009917597412131727\
+Epoch 1, global_step 17000, average loss: 0.009813807290047407\
+Epoch 1, global_step 17100, average loss: 0.013786691339919343\
+Epoch 1, global_step 17200, average loss: 0.016011815016390755\
+Epoch 1, global_step 17300, average loss: 0.009839350554393604\
+Epoch 1, global_step 17400, average loss: 0.01345700360252522\
+Epoch 1, global_step 17500, average loss: 0.007456449228338897\
+Epoch 1, global_step 17600, average loss: 0.009116838763002306\
+save checkpoint at data/ft_plms/gpt2_base_low_rank/freeze_plm_False/Jin2022/5Hz/his_10_fut_20_ss_15_epochs_40_bs_32_lr_0.0002_seed_1_rank_32_scheduled_sampling_True/checkpoint/epoch1\
+Epoch 2, global_step 17700, average loss: 0.010002492753555999\
+Epoch 2, global_step 17800, average loss: 0.009646900601219387\
+Epoch 2, global_step 17900, average loss: 0.011286122523015365\
+Epoch 2, global_step 18000, average loss: 0.009971461528912186\
+Epoch 2, global_step 18100, average loss: 0.009910952580394223\
+Epoch 2, global_step 18200, average loss: 0.007956561751198023\
+Epoch 2, global_step 18300, average loss: 0.008050059895031153\
+Epoch 2, global_step 18400, average loss: 0.01479828339186497\
+Epoch 2, global_step 18500, average loss: 0.007984303343109787\
+Epoch 2, global_step 18600, average loss: 0.007689821863314137\
+Epoch 2, global_step 18700, average loss: 0.007274380896706134\
+Epoch 2, global_step 18800, average loss: 0.007485155605245382\
+Epoch 2, global_step 18900, average loss: 0.006025107247987762\
+Epoch 2, global_step 19000, average loss: 0.013023135298863054\
+Epoch 2, global_step 19100, average loss: 0.011262070207158104\
+Epoch 2, global_step 19200, average loss: 0.014006164382444695\
+Epoch 2, global_step 19300, average loss: 0.011341658073361032\
+Epoch 2, global_step 19400, average loss: 0.013176388429710641\
+Epoch 2, global_step 19500, average loss: 0.01493618244305253\
+Epoch 2, global_step 19600, average loss: 0.012004347612382844\
+Epoch 2, global_step 19700, average loss: 0.009500019524712116\
+Epoch 2, global_step 19800, average loss: 0.0070144401420839135\
+Epoch 2, global_step 19900, average loss: 0.012880951226688921\
+Epoch 2, global_step 20000, average loss: 0.012107963307062163\
+Checkpoint saved at data/ft_plms/gpt2_base_low_rank/freeze_plm_False/Jin2022/5Hz/his_10_fut_20_ss_15_epochs_40_bs_32_lr_0.0002_seed_1_rank_32_scheduled_sampling_True/checkpoint\
+\
+}

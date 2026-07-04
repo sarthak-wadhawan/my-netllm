@@ -1,0 +1,1180 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:ics.py - http://git.io/lLljaA
+BEGIN:VEVENT
+DESCRIPTION:Strength: PULL + Core\nMobility: ---\nFocus: Peak Week
+DURATION:PT1H
+DTSTART:20260318T000000Z
+SUMMARY:Wed: 8 km Recovery (2. Prog.)
+UID:47156d6e-0957-4756-b0bc-0c8a5962ed61@4715.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: LEGS (Stability)\nMobility: ---\nFocus: Base & Bulletproofing
+DURATION:PT1H
+DTSTART:20251225T000000Z
+SUMMARY:Thu: 10 km Easy (1. Base)
+UID:cc946d40-e52f-4ad9-b7ae-66feb36f5bef@cc94.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: LEGS (Stability)\nMobility: ---\nFocus: Base & Bulletproofing
+DURATION:PT1H
+DTSTART:20251218T000000Z
+SUMMARY:Thu: 10 km Easy (1. Base)
+UID:8351ca5d-0d28-44ca-816b-d1337b331b33@8351.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: LEGS (Heavy)\nMobility: ---\nFocus: Peak Week\nNotes: Final heavy lift
+DURATION:PT1H
+DTSTART:20260315T000000Z
+SUMMARY:Sun: REST (2. Prog.)
+UID:c11698e6-086a-462e-a491-a0d722c7b5f2@c116.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: LEGS (Heavy)\nMobility: ---\nFocus: Deload Week
+DURATION:PT1H
+DTSTART:20260201T000000Z
+SUMMARY:Sun: REST (2. Prog.)
+UID:aa2454ad-1937-49d0-af24-e75d1cff4540@aa24.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Taper
+DURATION:PT1H
+DTSTART:20260407T000000Z
+SUMMARY:Tue: 8 km (incl. 4x2min @ MP) (3. Taper)
+UID:561119a0-3bcf-40b4-9a14-029ecf7ba566@5611.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Taper\nNotes: Stay sharp
+DURATION:PT1H
+DTSTART:20260331T000000Z
+SUMMARY:Tue: 8 km (incl. 3x5min @ MP) (3. Taper)
+UID:9ab9ec38-1c1f-4d0c-aa57-34c61c511642@9ab9.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 20 min foam roll\nFocus: Endurance & MP
+DURATION:PT1H
+DTSTART:20260307T000000Z
+SUMMARY:Sat: 30 km (w/ 2x8km @ MP) (2. Prog.)
+UID:112d20f6-d916-4dc1-9df6-47561184ce1d@112d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Active Recovery
+DURATION:PT1H
+DTSTART:20260220T000000Z
+SUMMARY:Fri: 9 km Easy (2. Prog.)
+UID:533645e5-6adf-4a41-990a-14037105472c@5336.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: PUSH\nMobility: 10 min pre-run\nFocus: Aerobic Base & Strength
+DURATION:PT1H
+DTSTART:20251222T000000Z
+SUMMARY:Mon: 11 km Easy (1. Base)
+UID:f5cbdfb7-7991-493c-ada0-bb794274eb48@f5cb.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Tempo
+DURATION:PT1H
+DTSTART:20251223T000000Z
+SUMMARY:Tue: 11 km (incl. 4x8min @ Tempo) (1. Base)
+UID:e7d65035-fcfa-4655-9982-c16f517be40b@e7d6.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: LEGS (Stability)\nMobility: ---\nFocus: Peak Week
+DURATION:PT1H
+DTSTART:20260312T000000Z
+SUMMARY:Thu: 10 km Easy (2. Prog.)
+UID:9e362627-8bd7-4c64-9346-bdd52a5c69c9@9e36.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: PULL + Core\nMobility: ---\nFocus: Peak Week
+DURATION:PT1H
+DTSTART:20260311T000000Z
+SUMMARY:Wed: 8 km Recovery (2. Prog.)
+UID:0a8d998a-7914-45a5-9761-d04e75c03e4b@0a8d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: LEGS (Heavy)\nMobility: ---\nFocus: Strength & Adaptation\nNotes: Eat protein. Sleep.
+DURATION:PT1H
+DTSTART:20251116T000000Z
+SUMMARY:Sun: REST (1. Base)
+UID:8746a177-d005-4749-b803-1b21e6eda22c@8746.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Peak Week
+DURATION:PT1H
+DTSTART:20260320T000000Z
+SUMMARY:Fri: 8 km Easy (2. Prog.)
+UID:e5201f4c-b5d4-4571-998d-02b224a62535@e520.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 20 min foam roll\nFocus: Deload Week
+DURATION:PT1H
+DTSTART:20260228T000000Z
+SUMMARY:Sat: 18 km (Easy) (2. Prog.)
+UID:ee81cefa-d2a5-4ac4-9c04-d9906b28048b@ee81.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Peak Week
+DURATION:PT1H
+DTSTART:20260310T000000Z
+SUMMARY:Tue: 15 km (incl. 5x1mi @ Tempo) (2. Prog.)
+UID:41ce5322-73c9-4b50-b823-05c9a86f2da8@41ce.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: PULL + Core\nMobility: ---\nFocus: Deload Week
+DURATION:PT1H
+DTSTART:20260225T000000Z
+SUMMARY:Wed: 8 km Recovery (2. Prog.)
+UID:a02f266c-a58a-480d-b199-49232a1e40ba@a02f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Taper
+DURATION:PT1H
+DTSTART:20260410T000000Z
+SUMMARY:Fri: 3 km Easy (3. Taper)
+UID:34ec37aa-47fe-4df3-b7bb-2b0b8a6fa844@34ec.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: PUSH\nMobility: 10 min pre-run\nFocus: Aerobic Base & Strength
+DURATION:PT1H
+DTSTART:20260209T000000Z
+SUMMARY:Mon: 10 km Easy (2. Prog.)
+UID:1a3be891-038f-4017-87ce-7427e57c17c3@1a3b.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: PULL + Core\nMobility: ---\nFocus: Deload Week
+DURATION:PT1H
+DTSTART:20260128T000000Z
+SUMMARY:Wed: 6 km Recovery (2. Prog.)
+UID:ec4c460f-8bf6-4305-aa30-c38ec6dcf34b@ec4c.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Active Recovery
+DURATION:PT1H
+DTSTART:20260206T000000Z
+SUMMARY:Fri: 8 km Easy (2. Prog.)
+UID:918f8244-0fc4-4383-a3e8-3d0dbd2a430d@918f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: PULL + Core\nMobility: ---\nFocus: Recovery & Strength\nNotes: Run SLOW (6:00+/km)
+DURATION:PT1H
+DTSTART:20251119T000000Z
+SUMMARY:Wed: 6 km Recovery (1. Base)
+UID:29418b2c-0900-4058-8287-b235187a2af7@2941.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: ---\nFocus: Taper\nNotes: REST
+DURATION:PT1H
+DTSTART:20260419T000000Z
+SUMMARY:Sun: REST (3. Taper)
+UID:1a6e4ab6-c124-4327-99da-b5e1546f6137@1a6e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: LEGS (Stability)\nMobility: ---\nFocus: Base & Bulletproofing
+DURATION:PT1H
+DTSTART:20260205T000000Z
+SUMMARY:Thu: 11 km Easy (2. Prog.)
+UID:0a42b967-04d0-4944-aeb8-6b8d9c4d96da@0a42.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: LEGS (Heavy)\nMobility: ---\nFocus: Deload Week
+DURATION:PT1H
+DTSTART:20260301T000000Z
+SUMMARY:Sun: REST (2. Prog.)
+UID:7117c06e-9d27-4775-9deb-bd6f1fa72c04@7117.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: PULL + Core\nMobility: ---\nFocus: Recovery & Strength
+DURATION:PT1H
+DTSTART:20260211T000000Z
+SUMMARY:Wed: 8 km Recovery (2. Prog.)
+UID:d3c4c20b-069d-4f3d-bd48-2de90c7f6f10@d3c4.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: PUSH\nMobility: 10 min pre-run\nFocus: Aerobic Base & Strength\nNotes: Back to business
+DURATION:PT1H
+DTSTART:20251208T000000Z
+SUMMARY:Mon: 10 km Easy (1. Base)
+UID:cb4f8b25-794f-423b-a110-06280572549a@cb4f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: LEGS (Heavy)\nMobility: ---\nFocus: Strength & Adaptation
+DURATION:PT1H
+DTSTART:20251214T000000Z
+SUMMARY:Sun: REST (1. Base)
+UID:25c12c71-82fd-424d-954d-39ca6f7061e4@25c1.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: PUSH\nMobility: 10 min pre-run\nFocus: Deload Week
+DURATION:PT1H
+DTSTART:20251229T000000Z
+SUMMARY:Mon: 8 km Easy (1. Base)
+UID:3d46b759-be80-4c15-ac57-3b9bdcb69d4c@3d46.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: LEGS (Heavy)\nMobility: ---\nFocus: Strength & Adaptation
+DURATION:PT1H
+DTSTART:20260111T000000Z
+SUMMARY:Sun: REST (2. Prog.)
+UID:2434b8da-22bc-4553-ab58-72416c5edf10@2434.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 10 min\nFocus: Race Week\nNotes: No lifting.
+DURATION:PT1H
+DTSTART:20260420T000000Z
+SUMMARY:Mon: 5 km Easy (4. Race)
+UID:a98e3bc1-90c7-4d60-b082-ee6c70a6fe8c@a98e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: PUSH\nMobility: 10 min pre-run\nFocus: Aerobic Base & Strength
+DURATION:PT1H
+DTSTART:20260119T000000Z
+SUMMARY:Mon: 12 km Easy (2. Prog.)
+UID:9c942c40-1731-4a78-a8d6-e807cafe294d@9c94.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: PULL + Core\nMobility: ---\nFocus: Recovery & Strength
+DURATION:PT1H
+DTSTART:20260304T000000Z
+SUMMARY:Wed: 8 km Recovery (2. Prog.)
+UID:4012b183-a011-409c-a8a2-c93372924073@4012.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Deload Week\nNotes: Stay light
+DURATION:PT1H
+DTSTART:20251202T000000Z
+SUMMARY:Tue: 6 km (incl. 6x100m Strides) (1. Base)
+UID:4146f214-e5a8-4336-a2f2-4dfa67c4eabc@4146.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Intervals\nNotes: Hit your 4:30/km pace
+DURATION:PT1H
+DTSTART:20251216T000000Z
+SUMMARY:Tue: 10 km (incl. 8x400m @ 5k) (1. Base)
+UID:ae750670-cb31-4aeb-8bef-a3b33a928d8f@ae75.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: LEGS (Heavy)\nMobility: ---\nFocus: Deload Week\nNotes: Lighter weights
+DURATION:PT1H
+DTSTART:20260104T000000Z
+SUMMARY:Sun: REST (1. Base)
+UID:418ac7df-aa36-4ead-af3d-6e9529986694@418a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 20 min foam roll\nFocus: Endurance
+DURATION:PT1H
+DTSTART:20260124T000000Z
+SUMMARY:Sat: 28 km (Easy) (2. Prog.)
+UID:4620dcc0-f1a5-440e-98fe-dcc9ced5e790@4620.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: PULL + Core\nMobility: ---\nFocus: Deload Week
+DURATION:PT1H
+DTSTART:20251203T000000Z
+SUMMARY:Wed: 5 km Recovery (1. Base)
+UID:6bb4bad0-5da8-4ecc-8798-058f10734d00@6bb4.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: LEGS (Stability)\nMobility: ---\nFocus: Base & Bulletproofing
+DURATION:PT1H
+DTSTART:20251120T000000Z
+SUMMARY:Thu: 9 km Easy (1. Base)
+UID:bf513aa1-28f1-4bec-ab11-12614bb37384@bf51.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: ---\nFocus: Taper
+DURATION:PT1H
+DTSTART:20260418T000000Z
+SUMMARY:Sat: 8 km (Easy) (3. Taper)
+UID:6746b29f-c577-4a76-91b5-c01494dd3d75@6746.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Active Recovery
+DURATION:PT1H
+DTSTART:20260123T000000Z
+SUMMARY:Fri: 8 km Easy (2. Prog.)
+UID:1d6b1ab6-304e-44e7-85f3-3142176abd22@1d6b.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 20 min foam roll\nFocus: Endurance
+DURATION:PT1H
+DTSTART:20251213T000000Z
+SUMMARY:Sat: 18 km (Easy) (1. Base)
+UID:982d758c-bf68-482c-bdff-fdd5c291078b@982d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: PUSH\nMobility: 10 min pre-run\nFocus: Aerobic Base & Strength
+DURATION:PT1H
+DTSTART:20251117T000000Z
+SUMMARY:Mon: 10 km Easy (1. Base)
+UID:d836884d-adb4-4ba3-a4db-0ddba55dd4de@d836.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: PULL + Core\nMobility: ---\nFocus: Taper
+DURATION:PT1H
+DTSTART:20260401T000000Z
+SUMMARY:Wed: 6 km Recovery (3. Taper)
+UID:2ec9c935-fc4d-45a7-bb1e-e3eb488b2ece@2ec9.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: ---\nFocus: RACE DAY\nNotes: Execute!
+DURATION:PT1H
+DTSTART:20260426T000000Z
+SUMMARY:Sun: MARATHON (4. Race)
+UID:89d91d25-2cab-4f96-b960-968f27a734be@89d9.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: LEGS (Stability)\nMobility: ---\nFocus: Base & Bulletproofing
+DURATION:PT1H
+DTSTART:20260305T000000Z
+SUMMARY:Thu: 10 km Easy (2. Prog.)
+UID:365f0f73-992c-454a-899a-0a08dc938b79@365f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: PUSH\nMobility: 10 min pre-run\nFocus: Aerobic Base & Strength
+DURATION:PT1H
+DTSTART:20251124T000000Z
+SUMMARY:Mon: 10 km Easy (1. Base)
+UID:58316cd9-1e5c-43d0-b3f0-3ff60911ad6e@5831.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 10 min\nFocus: Race Week\nNotes: Hydrate
+DURATION:PT1H
+DTSTART:20260422T000000Z
+SUMMARY:Wed: REST (4. Race)
+UID:841e2600-812c-4daa-9c29-332e93800232@841e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Deload Week
+DURATION:PT1H
+DTSTART:20260130T000000Z
+SUMMARY:Fri: 8 km Easy (2. Prog.)
+UID:92bcf063-593c-4d7a-8837-c3b5e78f4bb3@92bc.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Deload Week
+DURATION:PT1H
+DTSTART:20260327T000000Z
+SUMMARY:Fri: 6 km Easy (2. Prog.)
+UID:20d440e4-2fb5-4eb5-92fd-e8a1d9df28fc@20d4.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Tempo\nNotes: Big workout
+DURATION:PT1H
+DTSTART:20260303T000000Z
+SUMMARY:Tue: 14 km (incl. 3x15min @ Tempo) (2. Prog.)
+UID:06611f94-a8fe-49de-b8d1-4b5c67ca1b90@0661.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Active Recovery
+DURATION:PT1H
+DTSTART:20251226T000000Z
+SUMMARY:Fri: 8 km Easy (1. Base)
+UID:78b2c04f-c323-438b-aea8-8f957821817f@78b2.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 20 min foam roll\nFocus: Endurance
+DURATION:PT1H
+DTSTART:20251227T000000Z
+SUMMARY:Sat: 22 km (Easy) (1. Base)
+UID:341b8fbb-d0bd-4d97-a13a-059b86122006@341b.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: ---\nFocus: Taper
+DURATION:PT1H
+DTSTART:20260416T000000Z
+SUMMARY:Thu: 5 km Easy (3. Taper)
+UID:33e973e1-cab4-496d-a8a5-845b3c298c74@33e9.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 10 min\nFocus: Race Week\nNotes: Stay sharp\, very light
+DURATION:PT1H
+DTSTART:20260421T000000Z
+SUMMARY:Tue: 5 km (incl. 4x1min @ MP) (4. Race)
+UID:ced0796b-2b83-4a1f-9afc-fe645de3ff9f@ced0.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: PULL + Core\nMobility: ---\nFocus: Recovery & Strength
+DURATION:PT1H
+DTSTART:20260107T000000Z
+SUMMARY:Wed: 8 km Recovery (2. Prog.)
+UID:b118e13d-1ead-424b-a38e-e0c594cccd19@b118.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: PULL + Core\nMobility: ---\nFocus: Recovery & Strength\nNotes: Run SLOW (6:00+/km)
+DURATION:PT1H
+DTSTART:20251112T000000Z
+SUMMARY:Wed: 6 km Recovery (1. Base)
+UID:3e9100a1-91d4-4c36-8190-631c8ef98f60@3e91.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: PULL + Core\nMobility: ---\nFocus: Recovery & Strength
+DURATION:PT1H
+DTSTART:20260114T000000Z
+SUMMARY:Wed: 8 km Recovery (2. Prog.)
+UID:12dbe9c3-707d-45a2-a9f6-63b1449832bb@12db.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: LEGS (Stability)\nMobility: ---\nFocus: Base & Bulletproofing
+DURATION:PT1H
+DTSTART:20260115T000000Z
+SUMMARY:Thu: 11 km Easy (2. Prog.)
+UID:e57d6f9e-6def-49bc-bbc9-e66bb511809f@e57d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 20 min foam roll\nFocus: Peak Week\nNotes: Dress rehearsal
+DURATION:PT1H
+DTSTART:20260314T000000Z
+SUMMARY:Sat: 34 km (w/ 15km @ MP) (2. Prog.)
+UID:1bc0849a-e0a9-4294-81c1-0661e2c62e70@1bc0.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: PUSH\nMobility: 10 min pre-run\nFocus: Peak Week
+DURATION:PT1H
+DTSTART:20260309T000000Z
+SUMMARY:Mon: 10 km Easy (2. Prog.)
+UID:5d6b0fdd-4d93-4c9f-999a-284dd719ce2b@5d6b.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: ---\nFocus: Taper
+DURATION:PT1H
+DTSTART:20260402T000000Z
+SUMMARY:Thu: 8 km Easy (3. Taper)
+UID:2026d10c-6b72-48e4-98c3-26e24e775c67@2026.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Peak Week
+DURATION:PT1H
+DTSTART:20260313T000000Z
+SUMMARY:Fri: 8 km Easy (2. Prog.)
+UID:7bd79a2e-638c-4b66-9349-151fd195bebf@7bd7.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Active Recovery
+DURATION:PT1H
+DTSTART:20251128T000000Z
+SUMMARY:Fri: 6 km Easy (1. Base)
+UID:5fc6d76d-676f-4bdc-b3bc-cbd83490c9ee@5fc6.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: LEGS (Heavy)\nMobility: ---\nFocus: Strength & Adaptation
+DURATION:PT1H
+DTSTART:20260208T000000Z
+SUMMARY:Sun: REST (2. Prog.)
+UID:d027ffef-bd4e-47b0-8e36-1d1792d09a10@d027.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: LEGS (Heavy)\nMobility: ---\nFocus: Strength & Adaptation
+DURATION:PT1H
+DTSTART:20260308T000000Z
+SUMMARY:Sun: REST (2. Prog.)
+UID:ec5093b4-bbd9-4a28-a9aa-d3d6e7230fb5@ec50.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Deload Week
+DURATION:PT1H
+DTSTART:20260102T000000Z
+SUMMARY:Fri: 6 km Easy (1. Base)
+UID:8d6f1d32-bbfa-4aed-9d0e-714837555c88@8d6f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: LEGS (Stability)\nMobility: ---\nFocus: Base & Bulletproofing
+DURATION:PT1H
+DTSTART:20260122T000000Z
+SUMMARY:Thu: 12 km Easy (2. Prog.)
+UID:c098edae-a568-4160-94b2-880bd5425083@c098.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 10 min\nFocus: Race Week\nNotes: Hydrate
+DURATION:PT1H
+DTSTART:20260423T000000Z
+SUMMARY:Thu: REST (4. Race)
+UID:41b2e4f8-726e-4ca8-8d2a-2c17e81a5157@41b2.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: PUSH\nMobility: 10 min pre-run\nFocus: Taper\nNotes: No leg strength
+DURATION:PT1H
+DTSTART:20260330T000000Z
+SUMMARY:Mon: 8 km Easy (3. Taper)
+UID:0cb1c28d-1d37-4c9d-b1ea-c530fbd53599@0cb1.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: PUSH\nMobility: 10 min pre-run\nFocus: Aerobic Base & Strength
+DURATION:PT1H
+DTSTART:20260112T000000Z
+SUMMARY:Mon: 10 km Easy (2. Prog.)
+UID:8ba92fc8-7298-492a-8a08-21ccb524c990@8ba9.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: PUSH\nMobility: 10 min pre-run\nFocus: Peak Week
+DURATION:PT1H
+DTSTART:20260316T000000Z
+SUMMARY:Mon: 10 km Easy (2. Prog.)
+UID:147bf659-a514-492b-ba2f-897d2e15b892@147b.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 20 min foam roll\nFocus: Deload Week
+DURATION:PT1H
+DTSTART:20260103T000000Z
+SUMMARY:Sat: 14 km (Easy) (1. Base)
+UID:dbf3df9f-b70e-4316-814a-b7cbd7206ebd@dbf3.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Tempo
+DURATION:PT1H
+DTSTART:20260113T000000Z
+SUMMARY:Tue: 12 km (incl. 3x10min @ Tempo) (2. Prog.)
+UID:a542da40-a2d0-4fd5-8c7d-57f426fca963@a542.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: LEGS (Heavy)\nMobility: ---\nFocus: Strength & Adaptation
+DURATION:PT1H
+DTSTART:20260215T000000Z
+SUMMARY:Sun: REST (2. Prog.)
+UID:76f53044-48b8-4191-a037-583d2abe8d5b@76f5.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Marathon Pace\nNotes: Practice 5:00/km pace
+DURATION:PT1H
+DTSTART:20260203T000000Z
+SUMMARY:Tue: 10 km (incl. 3x2km @ MP) (2. Prog.)
+UID:6d44086d-501e-4797-9527-dad873795cb9@6d44.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 20 min foam roll\nFocus: Endurance\nNotes: Practice fueling
+DURATION:PT1H
+DTSTART:20251122T000000Z
+SUMMARY:Sat: 16 km (Easy) (1. Base)
+UID:a19fb100-d75d-4b6e-9b8a-4e5a4731a093@a19f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: PULL + Core\nMobility: ---\nFocus: Recovery & Strength
+DURATION:PT1H
+DTSTART:20260121T000000Z
+SUMMARY:Wed: 8 km Recovery (2. Prog.)
+UID:6247e9f1-fb4d-4fc6-a997-18c0a973c7e1@6247.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 20 min foam roll\nFocus: Peak Week\nNotes: Final long run!
+DURATION:PT1H
+DTSTART:20260321T000000Z
+SUMMARY:Sat: 34 km (Easy) (2. Prog.)
+UID:a2463440-d2ad-4650-8cac-8f410bd2c7a7@a246.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: PULL + Core\nMobility: ---\nFocus: Recovery & Strength
+DURATION:PT1H
+DTSTART:20251126T000000Z
+SUMMARY:Wed: 6 km Recovery (1. Base)
+UID:a5d0b10a-ec8a-49ab-a52e-70aeb749e3df@a5d0.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: PULL (Light)\nMobility: ---\nFocus: Taper
+DURATION:PT1H
+DTSTART:20260408T000000Z
+SUMMARY:Wed: 5 km Recovery (3. Taper)
+UID:4277e21d-a57e-49a8-8b57-7389ad59b774@4277.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 20 min foam roll\nFocus: Endurance
+DURATION:PT1H
+DTSTART:20260117T000000Z
+SUMMARY:Sat: 26 km (Easy) (2. Prog.)
+UID:3fcbfffb-436a-4105-9623-cf984a59753f@3fcb.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Deload Week
+DURATION:PT1H
+DTSTART:20251205T000000Z
+SUMMARY:Fri: 6 km Easy (1. Base)
+UID:69285b92-496b-4e10-97bc-1089df75977c@6928.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: LEGS (Stability)\nMobility: ---\nFocus: Deload Week
+DURATION:PT1H
+DTSTART:20260226T000000Z
+SUMMARY:Thu: 11 km Easy (2. Prog.)
+UID:6c5a0856-1ac2-4b6b-b885-3604ebf2765d@6c5a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: LEGS (Heavy)\nMobility: ---\nFocus: Strength & Adaptation
+DURATION:PT1H
+DTSTART:20251123T000000Z
+SUMMARY:Sun: REST (1. Base)
+UID:f726920f-fc48-4b1d-833f-77ce4c0cea45@f726.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: LEGS (Heavy)\nMobility: ---\nFocus: Peak Week\nNotes: Last one!
+DURATION:PT1H
+DTSTART:20260322T000000Z
+SUMMARY:Sun: REST (2. Prog.)
+UID:362636d0-3175-4f21-923c-4ba5793a7a9f@3626.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: PUSH\nMobility: 10 min pre-run\nFocus: Aerobic Base & Strength
+DURATION:PT1H
+DTSTART:20260202T000000Z
+SUMMARY:Mon: 10 km Easy (2. Prog.)
+UID:55cc2d85-715a-4f42-9783-4c0773266fb1@55cc.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: PUSH\nMobility: 10 min pre-run\nFocus: Deload Week
+DURATION:PT1H
+DTSTART:20260223T000000Z
+SUMMARY:Mon: 10 km Easy (2. Prog.)
+UID:063faf22-6076-4984-8999-07584980ce12@063f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Deload Week
+DURATION:PT1H
+DTSTART:20260224T000000Z
+SUMMARY:Tue: 10 km (incl. 4x1km @ MP) (2. Prog.)
+UID:fb219f50-adff-4884-ad17-5bee8ee51aae@fb21.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Deload Week
+DURATION:PT1H
+DTSTART:20260324T000000Z
+SUMMARY:Tue: 10 km (incl. 10x400m @ 5k) (2. Prog.)
+UID:77c6d380-c3c6-40e8-81ae-58f5517e55b1@77c6.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: ---\nFocus: Taper\nNotes: REST
+DURATION:PT1H
+DTSTART:20260412T000000Z
+SUMMARY:Sun: REST (3. Taper)
+UID:3260d1ac-d40f-429d-a1d0-122ca6993c01@3260.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: Bodyweight Core\nMobility: 10 min pre-run\nFocus: Taper
+DURATION:PT1H
+DTSTART:20260413T000000Z
+SUMMARY:Mon: 6 km Easy (3. Taper)
+UID:a0df2531-2f98-4de6-bcc5-ce173e503cca@a0df.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 20 min foam roll\nFocus: Endurance\nNotes: Fuel @ 45 & 90 mins
+DURATION:PT1H
+DTSTART:20251129T000000Z
+SUMMARY:Sat: 18 km (Easy) (1. Base)
+UID:228599b2-8266-478c-84f3-eeae65a83719@2285.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 20 min foam roll\nFocus: Deload Week
+DURATION:PT1H
+DTSTART:20251206T000000Z
+SUMMARY:Sat: 12 km (Easy) (1. Base)
+UID:5d9ca1f9-e18e-4f15-aafb-a34491908b1d@5d9c.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: LEGS (Stability)\nMobility: ---\nFocus: Deload Week
+DURATION:PT1H
+DTSTART:20260129T000000Z
+SUMMARY:Thu: 10 km Easy (2. Prog.)
+UID:b4c1404c-551c-4b2c-8345-59f6c1335329@b4c1.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 20 min foam roll\nFocus: Endurance & MP\nNotes: Fuel well
+DURATION:PT1H
+DTSTART:20260207T000000Z
+SUMMARY:Sat: 28 km (w/ 10km @ MP) (2. Prog.)
+UID:99b8b02a-6959-4d31-abb9-2999c0b0efff@99b8.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: LEGS (Heavy)\nMobility: ---\nFocus: Strength & Adaptation
+DURATION:PT1H
+DTSTART:20260222T000000Z
+SUMMARY:Sun: REST (2. Prog.)
+UID:c7301b2c-7ce6-43e6-b0a8-b512068b2d70@c730.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: ---\nFocus: Race Week\nNotes: Very\, very easy
+DURATION:PT1H
+DTSTART:20260424T000000Z
+SUMMARY:Fri: 3 km Shakeout (4. Race)
+UID:73490ef2-9224-4e40-abc3-fa713593c917@7349.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Form & Speed\nNotes: Strides are for form\, not sprints
+DURATION:PT1H
+DTSTART:20251111T000000Z
+SUMMARY:Tue: 6 km (incl. 8x100m Strides) (1. Base)
+UID:2aed5fba-9167-4649-8d98-19e52c60863a@2aed.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: LEGS (Heavy)\nMobility: ---\nFocus: Strength & Adaptation
+DURATION:PT1H
+DTSTART:20251228T000000Z
+SUMMARY:Sun: REST (1. Base)
+UID:b421093c-280d-4bea-9a3f-6a54e84f5452@b421.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 20 min foam roll\nFocus: Endurance & MP
+DURATION:PT1H
+DTSTART:20260214T000000Z
+SUMMARY:Sat: 30 km (w/ 12km @ MP) (2. Prog.)
+UID:ca4d519f-b19b-4ee1-9fed-daa69f4979b9@ca4d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: LEGS (Stability)\nMobility: ---\nFocus: Base & Bulletproofing
+DURATION:PT1H
+DTSTART:20251127T000000Z
+SUMMARY:Thu: 11 km Easy (1. Base)
+UID:5dd6124e-56ce-4f28-8e83-2435c6bdd3f7@5dd6.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Active Recovery
+DURATION:PT1H
+DTSTART:20251121T000000Z
+SUMMARY:Fri: 6 km Easy (1. Base)
+UID:2d8df21b-aae0-48ff-8778-2453341aa228@2d8d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Active Recovery
+DURATION:PT1H
+DTSTART:20260213T000000Z
+SUMMARY:Fri: 8 km Easy (2. Prog.)
+UID:8835485a-2f36-4b4d-8602-19db9ca64026@8835.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: ---\nFocus: Taper
+DURATION:PT1H
+DTSTART:20260409T000000Z
+SUMMARY:Thu: 6 km Easy (3. Taper)
+UID:cfbbe073-2b1a-4f01-819b-300809d5247e@cfbb.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: LEGS (Stability)\nMobility: ---\nFocus: Base & Bulletproofing
+DURATION:PT1H
+DTSTART:20260212T000000Z
+SUMMARY:Thu: 12 km Easy (2. Prog.)
+UID:e6a1e908-e41d-43af-bd50-60f73ab13cb4@e6a1.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Form & Speed
+DURATION:PT1H
+DTSTART:20251118T000000Z
+SUMMARY:Tue: 8 km (incl. 10x100m Strides) (1. Base)
+UID:0fee2cc4-d880-43d1-91ac-50dfdf4971c6@0fee.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: PULL + Core\nMobility: ---\nFocus: Recovery & Strength
+DURATION:PT1H
+DTSTART:20251224T000000Z
+SUMMARY:Wed: 8 km Recovery (1. Base)
+UID:9a94bd21-4f0a-4f11-b848-68ccd4eec6a2@9a94.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Intervals
+DURATION:PT1H
+DTSTART:20260106T000000Z
+SUMMARY:Tue: 10 km (incl. 6x800m @ 5k) (2. Prog.)
+UID:21e9ca2e-faff-4ea1-a4b7-23b4823e13cb@21e9.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 20 min foam roll\nFocus: Taper
+DURATION:PT1H
+DTSTART:20260404T000000Z
+SUMMARY:Sat: 16 km (Easy) (3. Taper)
+UID:9caf438a-5b10-4e00-8fd2-f6b54a3d2b73@9caf.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: PUSH\nMobility: 10 min pre-run\nFocus: Deload Week
+DURATION:PT1H
+DTSTART:20260323T000000Z
+SUMMARY:Mon: 10 km Easy (2. Prog.)
+UID:5d403d44-3563-4325-a4c6-656a73dac843@5d40.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: ---\nFocus: Taper\nNotes: REST
+DURATION:PT1H
+DTSTART:20260405T000000Z
+SUMMARY:Sun: REST (3. Taper)
+UID:2a9fef30-4d32-4630-84e8-48a9e8c976f8@2a9f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min foam roll\nFocus: Taper
+DURATION:PT1H
+DTSTART:20260417T000000Z
+SUMMARY:Fri: REST (3. Taper)
+UID:f388a532-e24a-4708-aaa6-bf5381aba601@f388.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: PUSH\nMobility: 10 min pre-run\nFocus: Aerobic Base & Strength
+DURATION:PT1H
+DTSTART:20251215T000000Z
+SUMMARY:Mon: 10 km Easy (1. Base)
+UID:f00f947c-f320-4459-b281-982eac0dfc4c@f00f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: LEGS (Stability)\nMobility: ---\nFocus: Deload Week
+DURATION:PT1H
+DTSTART:20260326T000000Z
+SUMMARY:Thu: 10 km Easy (2. Prog.)
+UID:e5d89c17-6b0e-4d97-9128-cbe61bba48c0@e5d8.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Active Recovery
+DURATION:PT1H
+DTSTART:20251219T000000Z
+SUMMARY:Fri: 8 km Easy (1. Base)
+UID:2a02db01-82ea-47fc-b4a5-6ba9171863a0@2a02.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Tempo\nNotes: Hit your 4:50/km pace
+DURATION:PT1H
+DTSTART:20251125T000000Z
+SUMMARY:Tue: 9 km (incl. 3x5min @ Tempo) (1. Base)
+UID:9f5d1139-7730-43b2-939b-0b2c35a917e6@9f5d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: LEGS (Heavy)\nMobility: ---\nFocus: Deload Week\nNotes: Lighter weights
+DURATION:PT1H
+DTSTART:20251207T000000Z
+SUMMARY:Sun: REST (1. Base)
+UID:d66640b7-35b7-437a-890a-d90de78bfd1d@d666.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Intervals
+DURATION:PT1H
+DTSTART:20260120T000000Z
+SUMMARY:Tue: 12 km (incl. 5x1000m @ 5k) (2. Prog.)
+UID:ea1de35f-ab90-4fc0-a4b2-37514ec653d5@ea1d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Deload Week
+DURATION:PT1H
+DTSTART:20260227T000000Z
+SUMMARY:Fri: 8 km Easy (2. Prog.)
+UID:d9c2f21f-0251-4e46-aeb3-3b3cd227c2df@d9c2.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: PUSH\nMobility: 10 min pre-run\nFocus: Aerobic Base & Strength
+DURATION:PT1H
+DTSTART:20260302T000000Z
+SUMMARY:Mon: 10 km Easy (2. Prog.)
+UID:bb3a8598-021d-499d-9cd1-1f09a1c7ba62@bb3a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: ---\nFocus: Race Week\nNotes: Final prep. Trust the plan.
+DURATION:PT1H
+DTSTART:20260425T000000Z
+SUMMARY:Sat: REST (4. Race)
+UID:f061dfee-7b06-473b-a2ce-4808daddabf6@f061.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: LEGS (Heavy)\nMobility: ---\nFocus: Strength & Adaptation
+DURATION:PT1H
+DTSTART:20260125T000000Z
+SUMMARY:Sun: REST (2. Prog.)
+UID:78906a31-0423-46a0-9ffb-5a90f62992ac@7890.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Intervals
+DURATION:PT1H
+DTSTART:20260217T000000Z
+SUMMARY:Tue: 12 km (incl. 6x1000m @ 5k) (2. Prog.)
+UID:4bf76a6e-a2df-44b6-91c5-af82fa3a707f@4bf7.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: PULL + Core\nMobility: ---\nFocus: Deload Week
+DURATION:PT1H
+DTSTART:20260325T000000Z
+SUMMARY:Wed: 6 km Recovery (2. Prog.)
+UID:52abda86-d777-4bc5-a476-0e1bc738aaf3@52ab.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 20 min foam roll\nFocus: Endurance
+DURATION:PT1H
+DTSTART:20260110T000000Z
+SUMMARY:Sat: 24 km (Easy) (2. Prog.)
+UID:0f25d0fc-b8ad-4410-bd14-af2e7975e3a2@0f25.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Active Recovery
+DURATION:PT1H
+DTSTART:20260116T000000Z
+SUMMARY:Fri: 8 km Easy (2. Prog.)
+UID:217d3efe-7270-4f31-af4b-bc32bffef6c4@217d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Peak Week
+DURATION:PT1H
+DTSTART:20260317T000000Z
+SUMMARY:Tue: 15 km (incl. 3x2mi @ Tempo) (2. Prog.)
+UID:5c273232-859a-4409-9327-67b094054aef@5c27.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: LEGS (Stability)\nMobility: ---\nFocus: Deload Week\nNotes: Bodyweight or light
+DURATION:PT1H
+DTSTART:20251204T000000Z
+SUMMARY:Thu: 8 km Easy (1. Base)
+UID:99b1823d-1c1b-4fa4-81a1-b726b3febc76@99b1.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Tempo
+DURATION:PT1H
+DTSTART:20251209T000000Z
+SUMMARY:Tue: 10 km (incl. 3x6min @ Tempo) (1. Base)
+UID:a3624550-2ad1-4ab0-ba2c-189b92c277e1@a362.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: PULL + Core\nMobility: ---\nFocus: Recovery & Strength
+DURATION:PT1H
+DTSTART:20251210T000000Z
+SUMMARY:Wed: 6 km Recovery (1. Base)
+UID:44499399-72bc-4119-9612-11c6e37d5974@4449.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: LEGS (Heavy)\nMobility: ---\nFocus: Strength & Adaptation
+DURATION:PT1H
+DTSTART:20260118T000000Z
+SUMMARY:Sun: REST (2. Prog.)
+UID:598c4e8b-a130-435a-981b-c5e32fc58dfc@598c.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: PULL + Core\nMobility: ---\nFocus: Deload Week
+DURATION:PT1H
+DTSTART:20251231T000000Z
+SUMMARY:Wed: 6 km Recovery (1. Base)
+UID:11bfeaa1-bca4-4b23-99dc-4b3331297363@11bf.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: PUSH\nMobility: 10 min pre-run\nFocus: Aerobic Base & Strength\nNotes: Run at 5:45-6:15/km pace
+DURATION:PT1H
+DTSTART:20251110T000000Z
+SUMMARY:Mon: 8 km Easy (1. Base)
+UID:1c928c86-ec9f-41e3-ab64-5b95a1836d97@1c92.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Deload Week
+DURATION:PT1H
+DTSTART:20260127T000000Z
+SUMMARY:Tue: 10 km (incl. 8x400m @ 5k) (2. Prog.)
+UID:c3562bcc-aa91-4c95-9111-bad66eb1df0a@c356.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: ---\nFocus: Taper
+DURATION:PT1H
+DTSTART:20260415T000000Z
+SUMMARY:Wed: 4 km Recovery (3. Taper)
+UID:a6e34b93-106b-44d3-aafb-faf3e23d317d@a6e3.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 20 min foam roll\nFocus: Deload Week
+DURATION:PT1H
+DTSTART:20260131T000000Z
+SUMMARY:Sat: 16 km (Easy) (2. Prog.)
+UID:bebcc0c2-2ed1-453e-a28c-a489b3127443@bebc.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Active Recovery
+DURATION:PT1H
+DTSTART:20260109T000000Z
+SUMMARY:Fri: 8 km Easy (2. Prog.)
+UID:3261ca30-2158-4017-8e5a-6d248416b83d@3261.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: LEGS (Stability)\nMobility: ---\nFocus: Peak Week
+DURATION:PT1H
+DTSTART:20260319T000000Z
+SUMMARY:Thu: 10 km Easy (2. Prog.)
+UID:1d22a6ed-bdfd-4768-bc2e-d0aca2ed1227@1d22.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: LEGS (Heavy)\nMobility: ---\nFocus: Deload Week
+DURATION:PT1H
+DTSTART:20260329T000000Z
+SUMMARY:Sun: REST (2. Prog.)
+UID:27fbc2a1-3e71-4b9f-9110-a5c34b3a1856@27fb.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: LEGS (Stability)\nMobility: ---\nFocus: Base & Bulletproofing
+DURATION:PT1H
+DTSTART:20260108T000000Z
+SUMMARY:Thu: 10 km Easy (2. Prog.)
+UID:adf6d243-b737-453f-a9ec-8735042dd72c@adf6.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 20 min foam roll\nFocus: Taper
+DURATION:PT1H
+DTSTART:20260411T000000Z
+SUMMARY:Sat: 12 km (Easy) (3. Taper)
+UID:b9232cdc-5a01-4529-93d4-c4efad7afe2c@b923.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 20 min foam roll\nFocus: Endurance
+DURATION:PT1H
+DTSTART:20251220T000000Z
+SUMMARY:Sat: 20 km (Easy) (1. Base)
+UID:a6cc04f2-df0d-4d36-96a5-4230fb47f95f@a6cc.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: LEGS (Stability)\nMobility: ---\nFocus: Base & Bulletproofing
+DURATION:PT1H
+DTSTART:20251211T000000Z
+SUMMARY:Thu: 10 km Easy (1. Base)
+UID:91ae691e-fe82-43af-9d00-3a07ebf0d358@91ae.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Tempo
+DURATION:PT1H
+DTSTART:20260210T000000Z
+SUMMARY:Tue: 12 km (incl. 4x1mi @ Tempo) (2. Prog.)
+UID:6a55f06b-88a1-4a9c-b9f8-cd15cb981dfb@6a55.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: PUSH (Light)\nMobility: 10 min pre-run\nFocus: Taper
+DURATION:PT1H
+DTSTART:20260406T000000Z
+SUMMARY:Mon: 6 km Easy (3. Taper)
+UID:6d0a8556-f58d-497c-963c-1900fff205d4@6d0a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Taper
+DURATION:PT1H
+DTSTART:20260414T000000Z
+SUMMARY:Tue: 7 km (incl. 3x2min @ MP) (3. Taper)
+UID:ede6b2a8-f3cd-464f-b401-a3b9a0c7585c@ede6.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 20 min foam roll\nFocus: Endurance\nNotes: Longest run!
+DURATION:PT1H
+DTSTART:20260221T000000Z
+SUMMARY:Sat: 32 km (Easy) (2. Prog.)
+UID:1e406459-0cde-4433-a7e4-85866e0f4862@1e40.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: PUSH\nMobility: 10 min pre-run\nFocus: Deload Week
+DURATION:PT1H
+DTSTART:20260126T000000Z
+SUMMARY:Mon: 10 km Easy (2. Prog.)
+UID:0ef7f9f6-b7d4-4b67-aa55-939ea32fecb9@0ef7.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: LEGS (Heavy)\nMobility: ---\nFocus: Strength & Adaptation
+DURATION:PT1H
+DTSTART:20251130T000000Z
+SUMMARY:Sun: REST (1. Base)
+UID:1154dcf6-3bbb-48f4-bd7e-93f1f4841a98@1154.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: LEGS (Heavy)\nMobility: ---\nFocus: Strength & Adaptation
+DURATION:PT1H
+DTSTART:20251221T000000Z
+SUMMARY:Sun: REST (1. Base)
+UID:b9c96cd8-f274-46bb-82c1-a2ac98baff11@b9c9.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Deload Week
+DURATION:PT1H
+DTSTART:20251230T000000Z
+SUMMARY:Tue: 8 km (incl. 3x3min @ Tempo) (1. Base)
+UID:17a73345-abe0-4701-8708-6c0e720d2f47@17a7.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: PULL + Core\nMobility: ---\nFocus: Recovery & Strength
+DURATION:PT1H
+DTSTART:20260204T000000Z
+SUMMARY:Wed: 8 km Recovery (2. Prog.)
+UID:aa27e06e-206b-4f6e-95ee-7894c0802885@aa27.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 20 min foam roll\nFocus: Deload Week
+DURATION:PT1H
+DTSTART:20260328T000000Z
+SUMMARY:Sat: 18 km (Easy) (2. Prog.)
+UID:6103bb66-2bd4-4d38-a637-55568d6a3cd7@6103.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: PUSH\nMobility: 10 min pre-run\nFocus: Aerobic Base & Strength
+DURATION:PT1H
+DTSTART:20260105T000000Z
+SUMMARY:Mon: 10 km Easy (2. Prog.)
+UID:22ff298c-d00d-4f74-ae55-6365509cbd0b@22ff.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Active Recovery\nNotes: Prep for long run
+DURATION:PT1H
+DTSTART:20251114T000000Z
+SUMMARY:Fri: 6 km Easy (1. Base)
+UID:b0194235-5fb3-43b5-b0ff-d47ada9e9d55@b019.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 20 min foam roll\nFocus: Endurance\nNotes: Fuel @ 45 mins in
+DURATION:PT1H
+DTSTART:20251115T000000Z
+SUMMARY:Sat: 16 km (Easy) (1. Base)
+UID:50ee1186-b46d-4174-bf15-513b2fbb76ec@50ee.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: PUSH\nMobility: 10 min pre-run\nFocus: Deload Week\nNotes: Lighter weights
+DURATION:PT1H
+DTSTART:20251201T000000Z
+SUMMARY:Mon: 8 km Easy (1. Base)
+UID:b7d203a3-da60-485f-87bb-88e6971e020a@b7d2.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Active Recovery
+DURATION:PT1H
+DTSTART:20260306T000000Z
+SUMMARY:Fri: 8 km Easy (2. Prog.)
+UID:82d93eb5-05a0-4db1-b646-c4165e18ef1e@82d9.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: LEGS (Stability)\nMobility: ---\nFocus: Base & Bulletproofing\nNotes: Focus on single-leg form
+DURATION:PT1H
+DTSTART:20251113T000000Z
+SUMMARY:Thu: 8 km Easy (1. Base)
+UID:4f31d302-f36f-4714-befe-e43434249045@4f31.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: LEGS (Stability)\nMobility: ---\nFocus: Base & Bulletproofing
+DURATION:PT1H
+DTSTART:20260219T000000Z
+SUMMARY:Thu: 13 km Easy (2. Prog.)
+UID:9e3cb38f-96b1-4625-88e6-6a7a8872f630@9e3c.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Active Recovery
+DURATION:PT1H
+DTSTART:20251212T000000Z
+SUMMARY:Fri: 6 km Easy (1. Base)
+UID:80bad5c9-4e4d-4b83-9f03-de10bc6a0db6@80ba.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: PULL + Core\nMobility: ---\nFocus: Recovery & Strength
+DURATION:PT1H
+DTSTART:20260218T000000Z
+SUMMARY:Wed: 8 km Recovery (2. Prog.)
+UID:c3e2a064-a82d-4a01-b5b2-c6f340e8eae4@c3e2.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: LEGS (Stability)\nMobility: ---\nFocus: Deload Week
+DURATION:PT1H
+DTSTART:20260101T000000Z
+SUMMARY:Thu: 8 km Easy (1. Base)
+UID:a82b2963-0d82-4cc8-82a6-ddd71c4c8749@a82b.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: PUSH\nMobility: 10 min pre-run\nFocus: Aerobic Base & Strength
+DURATION:PT1H
+DTSTART:20260216T000000Z
+SUMMARY:Mon: 11 km Easy (2. Prog.)
+UID:c663e9e2-6ddd-4bc6-91f1-6cb9ff1535c7@c663.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: PULL + Core\nMobility: ---\nFocus: Recovery & Strength
+DURATION:PT1H
+DTSTART:20251217T000000Z
+SUMMARY:Wed: 7 km Recovery (1. Base)
+UID:b9acf077-c9a9-4882-b130-61cf1e771ef5@b9ac.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Strength: ---\nMobility: 15 min post-run\nFocus: Taper
+DURATION:PT1H
+DTSTART:20260403T000000Z
+SUMMARY:Fri: 4 km Easy (3. Taper)
+UID:ec042523-4a02-418f-9487-7586c262bdcd@ec04.org
+END:VEVENT
+END:VCALENDAR

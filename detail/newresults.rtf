@@ -1,0 +1,235 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2822
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 Menlo-Regular;\f1\fnil\fcharset0 Menlo-Bold;}
+{\colortbl;\red255\green255\blue255;\red0\green0\blue0;\red57\green192\blue38;\red86\green32\blue244;
+}
+{\*\expandedcolortbl;;\csgray\c0;\cssrgb\c25706\c77963\c19557;\cssrgb\c41681\c25958\c96648;
+}
+\margl1440\margr1440\vieww28720\viewh16060\viewkind0
+\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\partightenfactor0
+
+\f0\fs28 \cf2 \CocoaLigature0 (vp_netllm) 
+\f1\b \cf3 user@mlearn
+\f0\b0 \cf2 :
+\f1\b \cf4 ~/sarthak/new_folder/NetLLM-master/viewport_prediction
+\f0\b0 \cf2 $ python run_old.py --test --test-dataset Jin2022 --his-window 10 --fut-window 20 --plm-type llama --plm-size base --epochs 40 --bs 1 --lr 0.0002 --grad-accum-steps 32 --device cuda:0 --steps-per-valid 5000 --save-checkpoint-per-epoch 1 --rank 32 --scheduled-sampling --model-path data/ft_plms/try_llama2_7b\
+/home/user/miniconda3/envs/vp_netllm/lib/python3.8/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.\
+  torch.utils._pytree._register_pytree_node(\
+/home/user/miniconda3/envs/vp_netllm/lib/python3.8/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.\
+  torch.utils._pytree._register_pytree_node(\
+/home/user/miniconda3/envs/vp_netllm/lib/python3.8/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.\
+  torch.utils._pytree._register_pytree_node(\
+Namespace(adapt=False, bs=1, compile=False, dataset_frequency=5, device='cuda:0', device_mid=None, device_out='cuda:0', epochs=40, epochs_per_valid=None, freeze_plm=False, fut_window=20, grad_accum_steps=32, his_window=10, lr=0.0002, mix_rate=0.04, model_path='data/ft_plms/try_llama2_7b', plm_size='base', plm_type='llama', rank=32, report_loss_per_steps=100, resume=False, resume_path=None, sample_step=15, save_checkpoint_per_epoch=1, save_checkpoint_per_step=None, scheduled_sampling=True, seed=1, steps_per_valid=5000, template_lr=None, test=True, test_dataset='Jin2022', train_dataset='Jin2022', trim_head=30, trim_tail=60, using_multimodal=False, using_teaching_forcing=False, weight_decay=0.0001)\
+Loading checkpoint shards:   0%|                                                                                               | 0/2 [00:00<?, ?it/s]/home/user/miniconda3/envs/vp_netllm/lib/python3.8/site-packages/torch/cuda/__init__.py:654: UserWarning: Can't initialize NVML\
+  warnings.warn("Can't initialize NVML")\
+Loading checkpoint shards: 100%|\uc0\u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 \u9608 | 2/2 [00:11<00:00,  5.88s/it]\
+If tokenizer is loaded:  [1, 22172, 3186] \
+\
+trainable params: 16777216 || all params: 6755201024 || trainable%: 0.2483599813002397\
+PLM model architecture:\
+PeftModelForFeatureExtraction(\
+  (base_model): LoraModel(\
+    (model): LlamaTaskHeadModel2(\
+      (model): LlamaModel(\
+        (embed_tokens): Embedding(32001, 4096)\
+        (layers): ModuleList(\
+          (0-31): 32 x LlamaDecoderLayer(\
+            (self_attn): LlamaAttention(\
+              (q_proj): Linear(\
+                in_features=4096, out_features=4096, bias=False\
+                (lora_dropout): ModuleDict(\
+                  (default): Dropout(p=0.05, inplace=False)\
+                )\
+                (lora_A): ModuleDict(\
+                  (default): Linear(in_features=4096, out_features=32, bias=False)\
+                )\
+                (lora_B): ModuleDict(\
+                  (default): Linear(in_features=32, out_features=4096, bias=False)\
+                )\
+                (lora_embedding_A): ParameterDict()\
+                (lora_embedding_B): ParameterDict()\
+              )\
+              (k_proj): Linear(in_features=4096, out_features=4096, bias=False)\
+              (v_proj): Linear(\
+                in_features=4096, out_features=4096, bias=False\
+                (lora_dropout): ModuleDict(\
+                  (default): Dropout(p=0.05, inplace=False)\
+                )\
+                (lora_A): ModuleDict(\
+                  (default): Linear(in_features=4096, out_features=32, bias=False)\
+                )\
+                (lora_B): ModuleDict(\
+                  (default): Linear(in_features=32, out_features=4096, bias=False)\
+                )\
+                (lora_embedding_A): ParameterDict()\
+                (lora_embedding_B): ParameterDict()\
+              )\
+              (o_proj): Linear(in_features=4096, out_features=4096, bias=False)\
+              (rotary_emb): LlamaRotaryEmbedding()\
+            )\
+            (mlp): LlamaMLP(\
+              (gate_proj): Linear(in_features=4096, out_features=11008, bias=False)\
+              (up_proj): Linear(in_features=4096, out_features=11008, bias=False)\
+              (down_proj): Linear(in_features=11008, out_features=4096, bias=False)\
+              (act_fn): SiLUActivation()\
+            )\
+            (input_layernorm): LlamaRMSNorm()\
+            (post_attention_layernorm): LlamaRMSNorm()\
+          )\
+        )\
+        (norm): LlamaRMSNorm()\
+      )\
+      (lm_head): Linear(in_features=4096, out_features=32001, bias=False)\
+      (task_head): SimpleLinearTaskHead(\
+        (task_head): Sequential(\
+          (0): Linear(in_features=4096, out_features=3, bias=True)\
+          (1): Tanh()\
+        )\
+      )\
+    )\
+  )\
+)\
+/home/user/miniconda3/envs/vp_netllm/lib/python3.8/site-packages/peft/utils/save_and_load.py:224: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.\
+  adapters_weights = torch.load(filename, map_location=torch.device(device))\
+run_old.py:47: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.\
+  model.embedding_model.modules_except_plm.load_state_dict(torch.load(os.path.join(model_dir, 'modules_except_plm.bin'), map_location=args.device))\
+Load weights from: data/ft_plms/try_llama2_7b\
+Testing on Jin2022 - seed: 1\
++-------+------+--------------------+--------------------+\
+| video | user |        mae         |        rmse        |\
++-------+------+--------------------+--------------------+\
+|   14  |  4   | 10.955068588256836 |  33.9129753112793  |\
+|   4   |  48  | 12.341938972473145 | 19.980403900146484 |\
+|   14  |  45  | 12.19542407989502  | 37.004268646240234 |\
+|   8   |  47  | 10.76034927368164  |  16.6571044921875  |\
+|   24  |  3   | 13.761653900146484 | 24.45343780517578  |\
+|   24  |  48  | 11.863500595092773 | 20.88005256652832  |\
+|   14  |  35  | 9.862516403198242  | 19.575761795043945 |\
+|   8   |  23  | 15.650641441345215 |  36.3018684387207  |\
+|   18  |  47  |  8.09510326385498  | 13.231818199157715 |\
+|   4   |  49  | 22.067913055419922 |  52.6745491027832  |\
+|   4   |  59  | 3.936126708984375  | 7.343253135681152  |\
+|   25  |  84  | 19.75946807861328  |  67.4407958984375  |\
+|   24  |  53  | 19.894922256469727 | 35.83206558227539  |\
+|   8   |  30  | 10.107075691223145 | 21.49673843383789  |\
+|   24  |  49  | 13.162471771240234 | 27.34212875366211  |\
+|   4   |  83  | 19.590932846069336 | 53.83043670654297  |\
+|   24  |  21  | 5.697119235992432  | 10.455792427062988 |\
+|   24  |  15  | 10.192059516906738 | 20.185882568359375 |\
+|   24  |  83  | 11.373032569885254 | 29.66517448425293  |\
+|   18  |  55  | 15.276668548583984 | 26.915348052978516 |\
+|   25  |  44  | 8.319586753845215  | 14.760842323303223 |\
+|   24  |  26  | 13.236268043518066 | 25.693212509155273 |\
+|   4   |  4   |  19.3831844329834  | 59.597373962402344 |\
+|   25  |  4   | 21.484525680541992 | 85.79229736328125  |\
+|   14  |  15  | 4.976174354553223  | 9.716279983520508  |\
+|   24  |  23  | 11.171314239501953 | 22.570173263549805 |\
+|   18  |  44  | 9.678439140319824  | 14.841292381286621 |\
+|   18  |  84  | 17.688453674316406 | 30.19679832458496  |\
+|   8   |  15  | 7.770135879516602  | 14.26361083984375  |\
+|   25  |  3   | 32.81565856933594  | 68.31328582763672  |\
+|   25  |  26  | 21.921995162963867 | 83.08428192138672  |\
+|   14  |  60  | 4.9900007247924805 | 9.254286766052246  |\
+|   24  |  30  | 4.203279495239258  | 6.771498680114746  |\
+|   8   |  49  | 27.505191802978516 | 70.55099487304688  |\
+|   18  |  30  | 4.389430999755859  | 7.448110580444336  |\
+|   18  |  45  | 11.226609230041504 | 18.99295997619629  |\
+|   25  |  53  | 17.424335479736328 | 31.433752059936523 |\
+|   25  |  60  | 16.799638748168945 | 58.92864990234375  |\
+|   14  |  47  | 7.0380964279174805 | 8.989731788635254  |\
+|   8   |  21  | 2.7512874603271484 | 4.389488697052002  |\
+|   25  |  21  | 7.379344463348389  | 20.03451156616211  |\
+|   8   |  45  | 10.136490821838379 | 17.348007202148438 |\
+|   14  |  55  | 5.594486713409424  | 15.574712753295898 |\
+|   18  |  4   | 6.090935707092285  | 9.347853660583496  |\
+|   25  |  55  | 16.690597534179688 | 45.90012741088867  |\
+|   24  |  4   | 6.092090606689453  | 17.587295532226562 |\
+|   4   |  47  | 10.716153144836426 | 34.36808776855469  |\
+|   24  |  59  | 8.722660064697266  | 14.949060440063477 |\
+|   4   |  30  | 1.7549370527267456 | 2.6787917613983154 |\
+|   18  |  60  | 7.599742889404297  | 17.34477424621582  |\
+|   8   |  48  | 12.523883819580078 | 35.87240982055664  |\
+|   8   |  26  | 9.479604721069336  | 15.15185260772705  |\
+|   24  |  44  | 6.297478199005127  | 10.418291091918945 |\
+|   14  |  22  | 6.441039562225342  | 10.481229782104492 |\
+|   25  |  59  | 21.20897674560547  | 56.757408142089844 |\
+|   25  |  49  | 28.818771362304688 | 62.60519790649414  |\
+|   4   |  45  | 7.9027228355407715 | 17.86789894104004  |\
+|   18  |  7   | 22.06729507446289  | 35.81021499633789  |\
+|   24  |  55  | 8.289822578430176  | 15.562853813171387 |\
+|   18  |  15  | 6.485257148742676  | 9.954852104187012  |\
+|   18  |  22  | 5.489924907684326  | 10.62909984588623  |\
+|   8   |  3   | 16.449546813964844 |  40.0786018371582  |\
+|   24  |  84  | 12.114286422729492 | 19.540414810180664 |\
+|   8   |  4   | 20.749343872070312 | 40.100738525390625 |\
+|   14  |  84  | 4.789345741271973  |  9.86403751373291  |\
+|   4   |  44  | 11.342659950256348 | 19.555391311645508 |\
+|   14  |  53  | 9.552434921264648  | 16.153444290161133 |\
+|   4   |  3   | 8.007543563842773  | 12.127589225769043 |\
+|   25  |  47  | 23.421432495117188 | 66.86885833740234  |\
+|   4   |  23  | 29.28340721130371  | 74.59489440917969  |\
+|   8   |  44  | 4.861622333526611  | 8.271743774414062  |\
+|   14  |  49  | 7.799068927764893  | 11.259042739868164 |\
+|   4   |  22  | 5.183428764343262  | 10.864771842956543 |\
+|   4   |  26  | 6.203773021697998  | 22.350431442260742 |\
+|   25  |  83  | 36.35307312011719  | 97.50113677978516  |\
+|   18  |  49  | 17.742525100708008 | 47.35151290893555  |\
+|   25  |  15  | 10.78610610961914  | 18.954805374145508 |\
+|   8   |  59  | 6.049008369445801  | 8.361644744873047  |\
+|   14  |  7   | 9.599725723266602  | 14.522581100463867 |\
+|   24  |  60  | 7.189206600189209  | 13.047684669494629 |\
+|   18  |  26  | 24.886350631713867 | 46.32345962524414  |\
+|   24  |  35  | 8.324230194091797  | 13.339997291564941 |\
+|   4   |  60  | 8.274044036865234  | 15.030216217041016 |\
+|   24  |  47  | 15.868642807006836 | 55.02602005004883  |\
+|   4   |  7   |  8.97667407989502  | 14.52501106262207  |\
+|   14  |  59  | 10.114127159118652 | 16.766042709350586 |\
+|   18  |  3   |  31.8568058013916  | 63.52430725097656  |\
+|   24  |  7   | 18.240177154541016 | 29.81178092956543  |\
+|   14  |  23  | 31.332237243652344 | 80.47088623046875  |\
+|   14  |  44  | 9.204689025878906  | 15.139081954956055 |\
+|   18  |  83  | 17.975522994995117 | 37.59537124633789  |\
+|   14  |  48  | 6.279150009155273  | 10.178654670715332 |\
+|   25  |  22  | 14.343656539916992 |  53.6295166015625  |\
+|   14  |  30  | 3.7979214191436768 |  6.2767333984375   |\
+|   25  |  23  | 24.448749542236328 | 67.49208068847656  |\
+|   8   |  60  | 3.2170212268829346 | 5.422382354736328  |\
+|   8   |  55  | 4.699738502502441  | 15.684697151184082 |\
+|   8   |  22  | 2.2768492698669434 | 3.068704128265381  |\
+|   18  |  53  | 26.79091453552246  | 46.03752136230469  |\
+|   8   |  7   | 15.47921085357666  | 26.15271759033203  |\
+|   25  |  7   | 32.175148010253906 | 81.52220916748047  |\
+|   8   |  83  | 13.117055892944336 | 22.571243286132812 |\
+|   24  |  45  | 8.341046333312988  | 14.60400676727295  |\
+|   24  |  22  | 4.267512798309326  | 8.282840728759766  |\
+|   8   |  35  | 15.066285133361816 | 24.614463806152344 |\
+|   4   |  53  | 13.420024871826172 | 19.97834014892578  |\
+|   25  |  48  | 20.22545623779297  | 54.00946807861328  |\
+|   25  |  35  | 18.37571907043457  | 40.475948333740234 |\
+|   4   |  21  | 2.4461820125579834 | 4.349832057952881  |\
+|   4   |  15  | 8.729422569274902  |  33.267822265625   |\
+|   18  |  48  | 14.142502784729004 | 26.371488571166992 |\
+|   8   |  53  | 21.731447219848633 |  40.9552116394043  |\
+|   8   |  84  | 13.356804847717285 | 24.709760665893555 |\
+|   4   |  84  | 15.324962615966797 | 30.868755340576172 |\
+|   14  |  3   | 12.968375205993652 | 20.199670791625977 |\
+|   25  |  45  | 20.60715675354004  | 58.094844818115234 |\
+|   14  |  26  | 9.410128593444824  | 20.78531265258789  |\
+|   14  |  83  | 14.096588134765625 | 27.257186889648438 |\
+|   4   |  35  | 7.2483673095703125 | 13.300688743591309 |\
+|   25  |  30  | 3.542675495147705  | 5.029688358306885  |\
+|   18  |  59  | 10.823933601379395 | 16.385648727416992 |\
+|   14  |  21  |  5.14361047744751  | 10.341649055480957 |\
+|   18  |  23  | 18.218883514404297 | 27.27364158630371  |\
+|   18  |  21  | 10.91365909576416  | 19.149673461914062 |\
+|   4   |  55  | 19.03105926513672  | 55.502174377441406 |\
+|   18  |  35  | 16.902700424194336 | 31.565410614013672 |\
+|   -1  |  -1  | 12.796860694885254 | 35.70561218261719  |\
++-------+------+--------------------+--------------------+\
+Results saved at data/results/llama_base/freeze_plm_False/Jin2022/5Hz/his_10_fut_20_ss_15_epochs_40_bs_32_lr_0.0002_seed_1_rank_32_teacher_forcing_False_scheduled_sampling_True_results.csv\
+Detail results saved at data/results/llama_base/freeze_plm_False/Jin2022/5Hz/his_10_fut_20_ss_15_epochs_40_bs_32_lr_0.0002_seed_1_rank_32_teacher_forcing_False_scheduled_sampling_True_results.csv\
+(vp_netllm) 
+\f1\b \cf3 user@mlearn
+\f0\b0 \cf2 :
+\f1\b \cf4 ~/sarthak/new_folder/NetLLM-master/viewport_prediction
+\f0\b0 \cf2 $ \
+}
